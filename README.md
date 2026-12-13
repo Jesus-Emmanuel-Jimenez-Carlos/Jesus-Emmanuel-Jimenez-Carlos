@@ -33,6 +33,8 @@ Inglés B1 con constancia oficial.
   Virtual Desktop, monitoreo, respaldos y gestión de parches, con scripts en
   Azure CLI y PowerShell.
 
+[![📄 Mi CV en línea](https://img.shields.io/badge/📄_Mi_CV_en_línea-Ver_CV-0a66c2?style=for-the-badge)](https://jesus-emmanuel-jimenez-carlos.github.io/my_profesional_web/)
+
 ## Enlaces
 
 - **LinkedIn:** [linkedin.com/in/jesusemmanueljimenezcarlos-isc](https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc)
